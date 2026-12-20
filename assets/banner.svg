@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="Ammar Ali — Computer Vision Engineer | AI Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B192C" />
+      <stop offset="55%" stop-color="#0F3D66" />
+      <stop offset="100%" stop-color="#134E6F" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="60%" stop-color="#0EA5E9" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Rounded Card Base -->
+  <rect width="1200" height="230" rx="14" fill="url(#bg)" />
+  <rect width="1200" height="230" rx="14" fill="url(#grid)" />
+
+  <!-- Subtle Computer Vision / Neural Network Motif (Right Side) -->
+  <g opacity="0.22" stroke="#7DD3FC" fill="none">
+    <!-- Bounding box corners -->
+    <path d="M 885 52 L 885 36 L 903 36" stroke-width="2.2" />
+    <path d="M 1030 36 L 1048 36 L 1048 52" stroke-width="2.2" />
+    <path d="M 885 130 L 885 146 L 903 146" stroke-width="2.2" />
+    <path d="M 1030 146 L 1048 146 L 1048 130" stroke-width="2.2" />
+    <!-- Neural / pose connections -->
+    <line x1="920" y1="90" x2="968" y2="62" stroke-width="1.3" />
+    <line x1="968" y1="62" x2="1015" y2="96" stroke-width="1.3" />
+    <line x1="920" y1="90" x2="960" y2="122" stroke-width="1.3" />
+    <line x1="960" y1="122" x2="1015" y2="96" stroke-width="1.3" />
+    <line x1="968" y1="62" x2="1095" y2="54" stroke-width="1" stroke-dasharray="4 4" />
+    <line x1="1015" y1="96" x2="1115" y2="132" stroke-width="1" stroke-dasharray="4 4" />
+    <line x1="960" y1="122" x2="1068" y2="178" stroke-width="1" stroke-dasharray="4 4" />
+    <line x1="825" y1="165" x2="920" y2="90" stroke-width="1" stroke-dasharray="4 4" />
+    <line x1="1095" y1="54" x2="1138" y2="92" stroke-width="1" />
+    <line x1="1115" y1="132" x2="1138" y2="92" stroke-width="1" />
+    <circle cx="920" cy="90" r="4.5" fill="#38BDF8" />
+    <circle cx="968" cy="62" r="5" fill="#7DD3FC" />
+    <circle cx="1015" cy="96" r="4.5" fill="#38BDF8" />
+    <circle cx="960" cy="122" r="4" fill="#7DD3FC" />
+    <circle cx="1095" cy="54" r="3.5" fill="#38BDF8" />
+    <circle cx="1115" cy="132" r="3.5" fill="#38BDF8" />
+    <circle cx="1138" cy="92" r="3" fill="#BAE6FD" />
+    <circle cx="1068" cy="178" r="3" fill="#7DD3FC" />
+    <circle cx="825" cy="165" r="3" fill="#7DD3FC" />
+  </g>
+
+  <!-- Subtle Glow Orb -->
+  <circle cx="970" cy="92" r="140" fill="#38BDF8" opacity="0.06" />
+
+  <!-- Small Label Tag -->
+  <rect x="64" y="46" width="166" height="24" rx="12" fill="#38BDF8" fill-opacity="0.16" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1" />
+  <text x="147" y="62" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="600" fill="#BAE6FD" text-anchor="middle" letter-spacing="1.4">GITHUB PORTFOLIO</text>
+
+  <!-- Main Name -->
+  <text x="64" y="128" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="54" font-weight="800" fill="#FFFFFF" letter-spacing="2.2">AMMAR ALI</text>
+
+  <!-- Accent Divider -->
+  <rect x="64" y="142" width="460" height="2.8" rx="1.4" fill="url(#accentLine)" />
+
+  <!-- Role Title -->
+  <text x="64" y="176" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#E0F2FE" letter-spacing="0.6">Computer Vision Engineer  |  AI Engineer</text>
+
+  <!-- Compact Location & Focus Line -->
+  <text x="64" y="202" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" fill="#93C5FD" letter-spacing="0.4">Islamabad, Pakistan  •  STAIR Lab, FAST-NUCES  •  Edge AI, Deep Learning &amp; Production Systems</text>
+</svg>
