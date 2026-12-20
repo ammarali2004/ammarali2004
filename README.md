@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F3D66,55:1A5276,100:0B2545&height=190&section=header&text=Ammar%20Ali&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Computer%20Vision%20Engineer%20%7C%20AI%20Engineer%20%7C%20Edge%20AI%20%26%20Multimodal%20Systems&descSize=17&descAlignY=63&descColor=DCE8F5" alt="Ammar Ali — Computer Vision & AI Engineer" width="100%" />
+<img src="./assets/banner.svg" alt="Ammar Ali — Computer Vision Engineer | AI Engineer" width="100%" />
 
 <!-- Quick Navigation & Social Badges -->
 <p>
@@ -188,8 +188,8 @@ I am a **Computer Vision & AI Engineer** who takes deep learning models from res
 ## GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ammarali2004&show_icons=true&theme=transparent&title_color=0F3D66&icon_color=1A5276&text_color=4B5563&hide_border=true&rank_icon=github" alt="Ammar Ali GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ammarali2004&layout=compact&theme=transparent&title_color=0F3D66&text_color=4B5563&hide_border=true&langs_count=8" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ammarali2004&show_icons=true&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=8B949E&hide_border=true&rank_icon=github" alt="Ammar Ali GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ammarali2004&layout=compact&theme=transparent&title_color=38BDF8&text_color=8B949E&hide_border=true&langs_count=8" alt="Top Languages" />
 </div>
 
 <div align="center">
